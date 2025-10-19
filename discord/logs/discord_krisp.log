@@ -1,0 +1,27 @@
+[2025-Oct-18 19:07:48.478 -03:00][ 1775: 1775][info ] Logging initialized
+[2025-Oct-18 19:07:48.478 -03:00][ 1775: 1775][info ] Initializing krisp SDK...
+[2025-Oct-18 19:07:48.478 -03:00][ 1775: 1775][info ] DoKrispInitialize
+[2025-Oct-18 19:07:48.953 -03:00][ 1775: 1775][info ] LoadDynamicKrisp
+[2025-Oct-18 19:07:48.953 -03:00][ 1775: 1775][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Oct-18 19:07:48.953 -03:00][ 1775: 1775][info ] Initializing Krisp SDK in PID 1775, addr 0x7f61b897cf90
+[2025-Oct-18 19:07:48.954 -03:00][ 1775: 1775][info ] Initialized Krisp SDK successfully
+[2025-Oct-18 19:07:48.954 -03:00][ 1775: 1775][info ] Krisp SDK initialized
+[2025-Oct-18 19:12:46.221 -03:00][ 3703: 3703][info ] Logging initialized
+[2025-Oct-18 19:12:46.221 -03:00][ 3703: 3703][info ] Initializing krisp SDK...
+[2025-Oct-18 19:12:46.221 -03:00][ 3703: 3703][info ] DoKrispInitialize
+[2025-Oct-18 19:12:46.714 -03:00][ 3703: 3703][info ] LoadDynamicKrisp
+[2025-Oct-18 19:12:46.714 -03:00][ 3703: 3703][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Oct-18 19:12:46.714 -03:00][ 3703: 3703][info ] Initializing Krisp SDK in PID 3703, addr 0x7f15fff8cf90
+[2025-Oct-18 19:12:46.715 -03:00][ 3703: 3703][info ] Initialized Krisp SDK successfully
+[2025-Oct-18 19:12:46.715 -03:00][ 3703: 3703][info ] Krisp SDK initialized
+[2025-Oct-18 19:12:48.973 -03:00][ 3703: 3703][info ] Logging initialized
+[2025-Oct-18 19:12:48.973 -03:00][ 3703: 3703][info ] Initializing krisp SDK...
+[2025-Oct-18 19:12:48.973 -03:00][ 3703: 3703][info ] Krisp SDK initialized
+[2025-Oct-18 19:37:59.714 -03:00][ 1629: 1629][info ] Logging initialized
+[2025-Oct-18 19:37:59.714 -03:00][ 1629: 1629][info ] Initializing krisp SDK...
+[2025-Oct-18 19:37:59.714 -03:00][ 1629: 1629][info ] DoKrispInitialize
+[2025-Oct-18 19:38:00.227 -03:00][ 1629: 1629][info ] LoadDynamicKrisp
+[2025-Oct-18 19:38:00.227 -03:00][ 1629: 1629][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Oct-18 19:38:00.227 -03:00][ 1629: 1629][info ] Initializing Krisp SDK in PID 1629, addr 0x7f1c4110cf90
+[2025-Oct-18 19:38:00.231 -03:00][ 1629: 1629][info ] Initialized Krisp SDK successfully
+[2025-Oct-18 19:38:00.231 -03:00][ 1629: 1629][info ] Krisp SDK initialized
